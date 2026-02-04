@@ -1,0 +1,3 @@
+comment = 'PostgreSQL authentication policy extension'
+default_version = '1.0'
+module_pathname = '$libdir/pg_auth_policy'
